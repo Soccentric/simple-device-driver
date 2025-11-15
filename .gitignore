@@ -1,0 +1,27 @@
+# Kernel build files
+*.o
+*.ko
+*.mod.c
+*.order
+*.symvers
+modules.builtin
+.tmp_versions/
+*.cmd
+
+# Application build files
+app/*_app
+app/*.o
+
+# Doxygen output
+docs/
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+# Doxyfile configuration for simple-device-driver
+PROJECT_NAME           = "simple-device-driver"
+PROJECT_BRIEF          = "Linux Kernel Module and Application"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = .
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+FILE_PATTERNS          = *.c *.h
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
